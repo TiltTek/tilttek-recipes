@@ -1,0 +1,28 @@
+{
+    "aliases": {},
+    "recipes": {
+        "tilttek/advent-calendar-bundle": [
+            "0.1"
+        ],
+        "tilttek/escape-room-bundle": [
+            "0.1"
+        ],
+        "tilttek/game-engine-bundle": [
+            "0.1"
+        ],
+        "tilttek/loot-tables-bundle": [
+            "0.1"
+        ],
+        "tilttek/table-safety-bundle": [
+            "0.1"
+        ]
+    },
+    "branch": "main",
+    "is_contrib": true,
+    "_links": {
+        "repository": "github.com/TiltTek/tilttek-recipes",
+        "origin_template": "{package}:{version}@github.com/TiltTek/tilttek-recipes:main",
+        "recipe_template": "https://raw.githubusercontent.com/TiltTek/tilttek-recipes/main/endpoint/{package_dotted}.{version}.json",
+        "recipe_template_relative": "{package_dotted}.{version}.json"
+    }
+}

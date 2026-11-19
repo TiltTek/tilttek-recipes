@@ -1,0 +1,38 @@
+{
+    "manifests": {
+        "tilttek/table-safety-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Tilttek\\TableSafetyBundle\\TilttekTableSafetyBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/tilttek_table_safety.yaml": {
+                    "contents": [
+                        "tilttek_table_safety:",
+                        "    # The service that says who takes part in a table and who runs it; every screen is refused without it.",
+                        "    # table_access: App\\TableSafety\\TableAccess",
+                        "    layout: base.html.twig",
+                        "    # mercure: { hub: mercure.hub.default }",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/routes/tilttek_table_safety.yaml": {
+                    "contents": [
+                        "tilttek_table_safety:",
+                        "    resource: '@TilttekTableSafetyBundle/config/routes.php'",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "60bc877677ecc0a60fca9379894ec0b8d07eb109"
+        }
+    }
+}

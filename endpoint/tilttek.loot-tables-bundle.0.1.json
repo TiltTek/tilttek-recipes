@@ -1,0 +1,35 @@
+{
+    "manifests": {
+        "tilttek/loot-tables-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Tilttek\\LootTablesBundle\\TilttekLootTablesBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/tilttek_loot_tables.yaml": {
+                    "contents": [
+                        "tilttek_loot_tables:",
+                        "    # The tables, one entry per side of the die, and the boxes a product rolls through the drawer \"loot-box:<key>\".",
+                        "    tables: {}",
+                        "    boxes: {}",
+                        "    # The draws of an order are committed as soon as it is placed; false leaves LootCommitments::commit() to you.",
+                        "    commit_on_place: true",
+                        "",
+                        "when@test:",
+                        "    tilttek_loot_tables:",
+                        "        store: memory",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "0614192de36b9bb6b9f01f7d6d14779ca4843901"
+        }
+    }
+}
