@@ -4,13 +4,25 @@
         "tilttek/advent-calendar-bundle": [
             "0.1"
         ],
+        "tilttek/dice-probability-bundle": [
+            "0.1"
+        ],
+        "tilttek/dice-tower": [
+            "0.1"
+        ],
         "tilttek/escape-room-bundle": [
+            "0.1"
+        ],
+        "tilttek/exchange-bundle": [
             "0.1"
         ],
         "tilttek/game-engine-bundle": [
             "0.1"
         ],
         "tilttek/loot-tables-bundle": [
+            "0.1"
+        ],
+        "tilttek/luck-tokens-bundle": [
             "0.1"
         ],
         "tilttek/table-safety-bundle": [

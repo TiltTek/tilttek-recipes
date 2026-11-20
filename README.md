@@ -28,9 +28,13 @@ A `composer require` of a package listed here then applies its recipe.
 | Package | Versions | What the recipe does |
 |---|---|---|
 | `tilttek/advent-calendar-bundle` | 0.1 | Registers the bundle, writes `config/packages/tilttek_advent_calendar.yaml` and the routes of `config/routes/tilttek_advent_calendar.yaml` |
+| `tilttek/dice-probability-bundle` | 0.1 | Registers the bundle, writes `config/packages/tilttek_dice_probability.yaml` |
+| `tilttek/dice-tower` | 0.1 | Registers the bundle, writes `config/packages/tilttek_dice_tower.yaml` and the routes of `config/routes/tilttek_dice_tower.yaml` |
 | `tilttek/escape-room-bundle` | 0.1 | Registers the bundle, writes `config/packages/tilttek_escape_room.yaml` and the routes of `config/routes/tilttek_escape_room.yaml` |
+| `tilttek/exchange-bundle` | 0.1 | Registers the bundle, writes `config/packages/tilttek_exchange.yaml` |
 | `tilttek/game-engine-bundle` | 0.1 | Registers the bundle, writes `config/packages/tilttek_game_engine.yaml` and the routes of `config/routes/tilttek_game_engine.yaml` |
 | `tilttek/loot-tables-bundle` | 0.1 | Registers the bundle, writes `config/packages/tilttek_loot_tables.yaml` |
+| `tilttek/luck-tokens-bundle` | 0.1 | Registers the bundle, writes `config/packages/tilttek_luck_tokens.yaml` |
 | `tilttek/table-safety-bundle` | 0.1 | Registers the bundle, writes `config/packages/tilttek_table_safety.yaml` and the routes of `config/routes/tilttek_table_safety.yaml` |
 
 ## Layout

@@ -1,0 +1,46 @@
+{
+    "manifests": {
+        "tilttek/dice-tower": {
+            "manifest": {
+                "bundles": {
+                    "Tilttek\\DiceTower\\TilttekDiceTowerBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/tilttek_dice_tower.yaml": {
+                    "contents": [
+                        "# The dice tower of a table, whose log is kept with Doctrine: create the table tilttek_dice_tower_drop with",
+                        "# doctrine:migrations:diff. The overlay is drawn with the Card recipe of the PHIL UX kit:",
+                        "#     php bin/console ux:install card --kit=github.com/parler-haut-interagir-librement/ux-kit",
+                        "tilttek_dice_tower:",
+                        "    # The service, a TableAccess, that says whether the current viewer may watch a table; nobody may without it.",
+                        "    # table_access: App\\Dice\\TableMembers",
+                        "    # Each new entry is pushed to the Mercure hub of symfony/mercure-bundle; without it, nothing is pushed.",
+                        "    hub: Symfony\\Component\\Mercure\\HubInterface",
+                        "",
+                        "when@test:",
+                        "    tilttek_dice_tower:",
+                        "        store: memory",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/routes/tilttek_dice_tower.yaml": {
+                    "contents": [
+                        "# The route of the entries a viewer missed, which the overlay reads when it is drawn again.",
+                        "tilttek_dice_tower:",
+                        "    resource: '@TilttekDiceTowerBundle/config/routes.php'",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "b3080d58c3d6d4ce27a329fa99f921d2980d390b"
+        }
+    }
+}
