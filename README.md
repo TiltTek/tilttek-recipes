@@ -35,6 +35,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `tilttek/game-engine-bundle` | 0.1 | Registers the bundle, writes `config/packages/tilttek_game_engine.yaml` and the routes of `config/routes/tilttek_game_engine.yaml` |
 | `tilttek/loot-tables-bundle` | 0.1 | Registers the bundle, writes `config/packages/tilttek_loot_tables.yaml` |
 | `tilttek/luck-tokens-bundle` | 0.1 | Registers the bundle, writes `config/packages/tilttek_luck_tokens.yaml` |
+| `tilttek/sets-bundle` | 0.1 | Registers the bundle, writes `config/packages/tilttek_sets.yaml` |
 | `tilttek/table-safety-bundle` | 0.1 | Registers the bundle, writes `config/packages/tilttek_table_safety.yaml` and the routes of `config/routes/tilttek_table_safety.yaml` |
 
 ## Layout
