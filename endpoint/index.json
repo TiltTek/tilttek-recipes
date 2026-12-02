@@ -19,10 +19,16 @@
         "tilttek/game-engine-bundle": [
             "0.1"
         ],
+        "tilttek/journal-bundle": [
+            "0.1"
+        ],
         "tilttek/loot-tables-bundle": [
             "0.1"
         ],
         "tilttek/luck-tokens-bundle": [
+            "0.1"
+        ],
+        "tilttek/reading-quests-bundle": [
             "0.1"
         ],
         "tilttek/sets-bundle": [
