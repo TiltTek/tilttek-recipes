@@ -1,6 +1,6 @@
 {
     "bundles": {
-        "Tilttek\\DiceTower\\TilttekDiceTowerBundle": ["all"]
+        "Tilttek\\DiceTowerBundle\\TilttekDiceTowerBundle": ["all"]
     },
     "copy-from-recipe": {
         "config/": "%CONFIG_DIR%/"

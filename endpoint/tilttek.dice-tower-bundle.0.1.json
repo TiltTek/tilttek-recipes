@@ -1,9 +1,9 @@
 {
     "manifests": {
-        "tilttek/dice-tower": {
+        "tilttek/dice-tower-bundle": {
             "manifest": {
                 "bundles": {
-                    "Tilttek\\DiceTower\\TilttekDiceTowerBundle": [
+                    "Tilttek\\DiceTowerBundle\\TilttekDiceTowerBundle": [
                         "all"
                     ]
                 },
@@ -40,7 +40,7 @@
                     "executable": false
                 }
             },
-            "ref": "b3080d58c3d6d4ce27a329fa99f921d2980d390b"
+            "ref": "b8daf17c78c568da6834aa72079b549ccffc5ca8"
         }
     }
 }
